@@ -1,0 +1,40 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dataset
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Training and evaluation outputs
+results/
+runs/
+wandb/
+
+# YOLOv12 repository generated files
+yolov12/runs/
+yolov12/__pycache__/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+pip_cache/
+yolov12/.git/
+configs/*_matched.txt
+yolov12/ultralytics.egg-info/
+yolov12/logs/

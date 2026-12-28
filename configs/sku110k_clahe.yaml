@@ -1,0 +1,8 @@
+path: E:/RetailYOLOv12_OCC_Final/datasets/SKU110K_CLAHE
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: object

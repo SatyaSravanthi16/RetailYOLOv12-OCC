@@ -1,0 +1,5 @@
+path: E:/RetailYOLOv12_OCC_Final/datasets/SKU110K_Rehearsal
+train: images/train
+val: images/val
+names:
+  0: object

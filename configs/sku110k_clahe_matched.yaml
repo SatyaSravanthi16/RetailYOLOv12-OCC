@@ -1,0 +1,8 @@
+﻿path: E:/RetailYOLOv12_OCC_Final/datasets/SKU110K_CLAHE
+
+train: E:/RetailYOLOv12_OCC_Final/configs/sku110k_clahe_train_matched.txt
+val: E:/RetailYOLOv12_OCC_Final/configs/sku110k_clahe_val_matched.txt
+test: E:/RetailYOLOv12_OCC_Final/configs/sku110k_clahe_test_matched.txt
+
+names:
+  0: object
